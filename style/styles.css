@@ -1,0 +1,13 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.caixa {
+    margin: 30px;
+    display: flex;
+    width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+    justify-self: center;
+    justify-content: center;
+    background-color: rgb(245, 245, 245);
+}
